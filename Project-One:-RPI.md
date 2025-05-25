@@ -9,3 +9,5 @@ Purpose: To take input from a user and use it to find the Rating Percentage Inde
 1. Adding two options, one for manual user input, the other to read from a file
 2. Because of the way that RPI is calculated, have it do each step in sequence so it calculate properly
 3. Could might be made shorter with a function or two
+
+([Back Home](https://github.com/TheBadesman/Summer-Projects/wiki))
